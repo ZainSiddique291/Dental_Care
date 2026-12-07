@@ -50,17 +50,36 @@ export default function AppointmentSection({ selectedService }) {
                     <h3 className="font-heading text-sm font-bold text-[#12304A]">
                       Phone & WhatsApp Desk
                     </h3>
-                    <p className="mt-0.5 text-xs sm:text-sm text-[#71808D]">
-                      Phone: {clinicConfig.phoneDisplay}
-                    </p>
-                    <p className="text-xs text-[#71808D] mt-0.5 inline-flex items-center gap-1">
-                      <MessageCircle className="h-3.5 w-3.5 text-[#159A9A]" aria-hidden="true" />
-                      <span>
-                        {hasWhatsApp
-                          ? `WhatsApp: ${clinicConfig.whatsappDisplay}`
-                          : `WhatsApp: ${clinicConfig.whatsappDisplay}`}
-                      </span>
-                    </p>
+                    <div className="mt-1 space-y-1.5">
+                      {clinicConfig.phoneRaw ? (
+                        <a
+                          href={`tel:${clinicConfig.phoneRaw}`}
+                          className="block text-xs sm:text-sm font-medium text-[#12304A] hover:text-[#159A9A] transition-colors"
+                        >
+                          Phone: {clinicConfig.phoneDisplay}
+                        </a>
+                      ) : (
+                        <p className="text-xs sm:text-sm text-[#71808D]">
+                          Phone: {clinicConfig.phoneDisplay}
+                        </p>
+                      )}
+                      {hasWhatsApp ? (
+                        <a
+                          href={`https://wa.me/${clinicConfig.whatsappNumber}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#159A9A] hover:underline"
+                        >
+                          <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          <span>WhatsApp: {clinicConfig.whatsappDisplay}</span>
+                        </a>
+                      ) : (
+                        <p className="text-xs text-[#71808D] inline-flex items-center gap-1">
+                          <MessageCircle className="h-3.5 w-3.5 text-[#159A9A]" aria-hidden="true" />
+                          <span>WhatsApp: {clinicConfig.whatsappDisplay}</span>
+                        </p>
+                      )}
+                    </div>
                   </div>
                 </div>
 

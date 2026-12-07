@@ -44,11 +44,11 @@ export default function ContactSection() {
                 <Phone className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="font-heading text-sm font-bold text-[#12304A]">Phone & WhatsApp</h3>
-              <div className="mt-1.5 space-y-1.5 text-sm">
+              <div className="mt-1.5 space-y-2.5 text-sm">
                 {hasPhone ? (
                   <a
                     href={`tel:${clinicConfig.phoneRaw}`}
-                    className="block font-medium text-[#263746] hover:text-[#159A9A] transition-colors"
+                    className="block font-semibold text-[#12304A] hover:text-[#159A9A] transition-colors"
                   >
                     {clinicConfig.phoneDisplay}
                   </a>
@@ -61,9 +61,9 @@ export default function ContactSection() {
                     href={`https://wa.me/${clinicConfig.whatsappNumber}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#159A9A] hover:underline"
+                    className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl bg-[#E8F6F3] border border-[#159A9A]/30 px-3 py-1.5 text-xs font-semibold text-[#12304A] hover:bg-[#159A9A] hover:text-white transition-colors"
                   >
-                    <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                    <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     <span>WhatsApp: {clinicConfig.whatsappDisplay}</span>
                   </a>
                 ) : (
@@ -72,6 +72,7 @@ export default function ContactSection() {
                     <span>WhatsApp: {clinicConfig.whatsappDisplay}</span>
                   </p>
                 )}
+                <p className="text-[11px] text-[#71808D]">Demo contact number (easy to update)</p>
               </div>
             </div>
 

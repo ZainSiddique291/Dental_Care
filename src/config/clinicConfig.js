@@ -19,12 +19,12 @@ export const clinicConfig = {
   ],
   walkInNotice: 'Walk-ins Welcome • Appointments Preferred',
 
-  // Contact Details (Placeholders — replace with verified clinic numbers)
-  phoneDisplay: '+92 3XX XXXXXXX (Placeholder)',
-  phoneDisplayShort: '+92 3XX XXXXXXX',
-  phoneRaw: '', // e.g., '+923001234567' when configured
-  whatsappDisplay: '+92 3XX XXXXXXX (Placeholder)',
-  whatsappNumber: '', // Digits only with country code, e.g., '923001234567'
+  // Contact Details (Temporary demo contact info — replace with verified clinic numbers)
+  phoneDisplay: '+1 (202) 555-0147',
+  phoneDisplayShort: '+1 (202) 555-0147',
+  phoneRaw: '+12025550147',
+  whatsappDisplay: '+1 (202) 555-0147',
+  whatsappNumber: '12025550147', // International digits only for wa.me links
   email: 'appointments@yourclinic.pk',
 
   // Location Placeholders (Pakistan context — do not hardcode an unverified address)
@@ -107,22 +107,6 @@ export const dentalServices = [
       'Structured orthodontic alignment options designed to gradually improve tooth positioning, spacing, and bite comfort.',
     iconName: 'Smile',
     imageKey: 'orthodontics',
-  },
-  {
-    id: 'tooth-extraction',
-    title: 'Tooth Extraction',
-    description:
-      'Gentle, carefully planned removal of severely damaged, impacted, or problematic teeth with clear aftercare guidance.',
-    iconName: 'CheckCircle2',
-    imageKey: 'extraction',
-  },
-  {
-    id: 'crowns-bridges',
-    title: 'Crowns & Bridges',
-    description:
-      'Custom-fitted restorative crowns and dental bridges crafted to strengthen weakened teeth and fill gaps naturally.',
-    iconName: 'Crown',
-    imageKey: 'crowns',
   },
   {
     id: 'pediatric-dentistry',
@@ -250,7 +234,7 @@ export const faqItems = [
   {
     question: 'What services does the clinic provide?',
     answer:
-      'The clinic offers general dentistry, teeth cleaning and scaling, teeth whitening, dental fillings, root canal treatment, dental implants, braces and orthodontics, tooth extraction, crowns and bridges, and pediatric dentistry.',
+      'The clinic offers general dentistry, teeth cleaning and scaling, teeth whitening, dental fillings, root canal treatment, dental implants, braces and orthodontics, and pediatric dentistry.',
   },
   {
     question: 'Do I need an appointment before visiting?',

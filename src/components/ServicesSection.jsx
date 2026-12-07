@@ -45,8 +45,8 @@ export default function ServicesSection({ onSelectService }) {
           </p>
         </div>
 
-        {/* Responsive Balanced Grid (Centered final row on desktop) */}
-        <div className="flex flex-wrap justify-center gap-5 sm:gap-6">
+        {/* Responsive 4-Column Desktop / 2-Column Tablet / 1-Column Mobile Grid (8 Cards) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
           {dentalServices.map((service) => {
             const Icon = serviceIconMap[service.iconName] || Stethoscope;
             const imageSrc = serviceMediaMap[service.imageKey];
@@ -54,7 +54,7 @@ export default function ServicesSection({ onSelectService }) {
             return (
               <article
                 key={service.id}
-                className="group flex flex-col w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] xl:w-[calc(25%-18px)] rounded-2xl bg-white border border-[#E4EDF1] overflow-hidden shadow-2xs hover:shadow-md hover:shadow-[#12304A]/8 hover:-translate-y-1 hover:border-[#159A9A]/40 transition-all duration-300"
+                className="group flex h-full flex-col rounded-2xl bg-white border border-[#E4EDF1] overflow-hidden shadow-2xs hover:shadow-md hover:shadow-[#12304A]/8 hover:-translate-y-1 hover:border-[#159A9A]/40 transition-all duration-300"
               >
                 {/* Visual Header */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E8F6F3]">

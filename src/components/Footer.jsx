@@ -80,7 +80,7 @@ export default function Footer() {
               Dental Services
             </h3>
             <ul className="grid grid-cols-1 gap-2 text-sm">
-              {dentalServices.slice(0, 7).map((service) => (
+              {dentalServices.map((service) => (
                 <li key={service.id}>
                   <a
                     href="#services"
@@ -107,11 +107,38 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="h-4 w-4 text-[#159A9A] shrink-0 mt-0.5" aria-hidden="true" />
-                <span>{clinicConfig.phoneDisplay}</span>
+                {clinicConfig.phoneRaw ? (
+                  <a
+                    href={`tel:${clinicConfig.phoneRaw}`}
+                    className="hover:text-[#9AD5D5] transition-colors font-medium"
+                  >
+                    {clinicConfig.phoneDisplay}
+                  </a>
+                ) : (
+                  <span>{clinicConfig.phoneDisplay}</span>
+                )}
               </li>
+              {clinicConfig.whatsappNumber && (
+                <li className="flex items-start gap-2.5">
+                  <MessageCircle className="h-4 w-4 text-[#159A9A] shrink-0 mt-0.5" aria-hidden="true" />
+                  <a
+                    href={`https://wa.me/${clinicConfig.whatsappNumber}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#9AD5D5] transition-colors font-medium"
+                  >
+                    WhatsApp: {clinicConfig.whatsappDisplay}
+                  </a>
+                </li>
+              )}
               <li className="flex items-start gap-2.5">
                 <Mail className="h-4 w-4 text-[#159A9A] shrink-0 mt-0.5" aria-hidden="true" />
-                <span className="break-all">{clinicConfig.email}</span>
+                <a
+                  href={`mailto:${clinicConfig.email}`}
+                  className="break-all hover:text-[#9AD5D5] transition-colors"
+                >
+                  {clinicConfig.email}
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="h-4 w-4 text-[#159A9A] shrink-0 mt-0.5" aria-hidden="true" />

@@ -10,21 +10,24 @@ import {
 import { clinicConfig, dentalServices } from '../config/clinicConfig';
 
 /**
- * Validates Pakistani mobile and landline phone numbers.
- * Accepts formats such as:
- * - +92 300 1234567 / +923001234567
- * - 0300 1234567 / 0300-1234567 / 03001234567
- * - +92 42 35761234 / 042 35761234 (landline)
+ * Validates Pakistani (+92 / 03XX) and US (+1) demo phone numbers.
  */
 export function isValidPakistaniPhone(value) {
   const cleaned = value.replace(/[\s\-()]/g, '');
-  const mobileRegex = /^(\+92|0092|92|0)?3\d{9}$/;
-  const landlineRegex = /^(\+92|0092|92|0)?[2-9]\d{8,9}$/;
-  return mobileRegex.test(cleaned) || landlineRegex.test(cleaned);
+  const pkMobileRegex = /^(\+92|0092|92|0)?3\d{9}$/;
+  const pkLandlineRegex = /^(\+92|0092|92|0)?[2-9]\d{8,9}$/;
+  const usPhoneRegex = /^(\+1|1)?[2-9]\d{9}$/;
+  return pkMobileRegex.test(cleaned) || pkLandlineRegex.test(cleaned) || usPhoneRegex.test(cleaned);
 }
 
 export function normalizePakistaniPhone(value) {
   const cleaned = value.replace(/[\s\-()]/g, '');
+  if (cleaned.startsWith('+1') && cleaned.length === 12) {
+    return cleaned;
+  }
+  if (cleaned.startsWith('1') && cleaned.length === 11) {
+    return `+${cleaned}`;
+  }
   if (cleaned.startsWith('0092')) {
     return `+92${cleaned.slice(4)}`;
   }
