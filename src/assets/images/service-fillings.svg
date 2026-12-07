@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bg-f" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E8F6F3"/>
+      <stop offset="100%" stop-color="#D2EFE9"/>
+    </radialGradient>
+    <linearGradient id="tooth-f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E9F2F3"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-f)"/>
+  <ellipse cx="320" cy="300" rx="115" ry="16" fill="#12304A" opacity="0.08"/>
+  <!-- Molar with smooth composite restoration -->
+  <path d="M242 128C226 146 226 180 238 210L256 268C262 284 282 290 294 278C302 270 310 254 320 254C330 254 338 270 346 278C358 290 378 284 384 268L402 210C414 180 414 146 398 128C380 108 352 106 334 114C325 118 315 118 306 114C288 106 260 108 242 128Z" fill="url(#tooth-f)" stroke="#12304A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Composite filling zone highlighted neatly -->
+  <path d="M286 112C302 104 338 104 354 112C358 128 346 146 320 146C294 146 282 128 286 112Z" fill="#E8F6F3" stroke="#159A9A" stroke-width="3"/>
+  <path d="M300 124C312 129 328 129 340 124" stroke="#159A9A" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Curing light / Precision applicator -->
+  <path d="M402 72L456 54L464 74L410 92C402 95 394 89 394 81C394 76 397 73 402 72Z" fill="#12304A"/>
+  <path d="M398 92L346 114" stroke="#159A9A" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <circle cx="338" cy="118" r="10" fill="#159A9A" opacity="0.22"/>
+  <circle cx="338" cy="118" r="4" fill="#159A9A"/>
+  <!-- Protective check badge -->
+  <circle cx="215" cy="128" r="22" fill="#FFFFFF" stroke="#159A9A" stroke-width="2.5"/>
+  <path d="M206 128L212 134L225 121" stroke="#159A9A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

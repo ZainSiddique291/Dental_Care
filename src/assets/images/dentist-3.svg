@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="d3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F8FA"/>
+      <stop offset="100%" stop-color="#E2F2EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#d3bg)"/>
+  <circle cx="320" cy="182" r="130" fill="#FFFFFF" fill-opacity="0.6"/>
+  <!-- Dentist specialist silhouette placeholder in white coat & teal scrubs -->
+  <path d="M180 480C188 386 244 338 320 338C396 338 452 386 460 480H180Z" fill="#FFFFFF" stroke="#12304A" stroke-width="4"/>
+  <path d="M278 340L320 422L362 340" fill="#159A9A" fill-opacity="0.2" stroke="#159A9A" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="320" cy="196" r="56" fill="#FFFFFF" stroke="#12304A" stroke-width="4"/>
+  <path d="M278 168C288 144 310 138 324 138C344 138 360 150 364 170" stroke="#12304A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 212C308 222 332 222 340 212" stroke="#159A9A" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Clinical ID badge -->
+  <rect x="358" y="388" width="44" height="30" rx="5" fill="#E8F6F3" stroke="#12304A" stroke-width="2.5"/>
+  <line x1="366" y1="398" x2="394" y2="398" stroke="#159A9A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="366" y1="408" x2="388" y2="408" stroke="#12304A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

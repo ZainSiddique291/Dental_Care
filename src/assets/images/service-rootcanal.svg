@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bg-rc" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E8F6F3"/>
+      <stop offset="100%" stop-color="#CFECE6"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-rc)"/>
+  <ellipse cx="320" cy="308" rx="110" ry="15" fill="#12304A" opacity="0.08"/>
+  <!-- Outer tooth silhouette -->
+  <path d="M248 112C228 134 228 172 240 206L262 276C268 292 286 296 294 282C303 266 310 232 320 232C330 232 337 266 346 282C354 296 372 292 378 276L400 206C412 172 412 134 392 112C374 92 348 92 332 100C324 104 316 104 308 100C292 92 266 92 248 112Z" fill="#FFFFFF" stroke="#12304A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner pulp chamber & clean sealed root canals -->
+  <path d="M286 142C286 126 302 120 320 120C338 120 354 126 354 142C354 158 340 166 340 184L358 268C360 274 353 277 349 271L327 194C325 186 315 186 313 194L291 271C287 277 280 274 282 268L300 184C300 166 286 158 286 142Z" fill="#E8F6F3" stroke="#159A9A" stroke-width="3"/>
+  <!-- Clean canal treatment lines -->
+  <path d="M312 150L288 264" stroke="#159A9A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M328 150L352 264" stroke="#159A9A" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="320" cy="138" rx="22" ry="10" fill="#159A9A" opacity="0.25"/>
+  <!-- Crown seal -->
+  <path d="M294 106C310 100 330 100 346 106L342 122H298L294 106Z" fill="#12304A"/>
+  <!-- Calm comfort ring -->
+  <circle cx="430" cy="126" r="24" fill="#FFFFFF" stroke="#159A9A" stroke-width="2.5"/>
+  <path d="M420 126H440M430 116V136" stroke="#159A9A" stroke-width="3" stroke-linecap="round"/>
+</svg>

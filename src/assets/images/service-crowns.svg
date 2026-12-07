@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bg-cb" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E8F6F3"/>
+      <stop offset="100%" stop-color="#CDECE6"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-cb)"/>
+  <ellipse cx="320" cy="296" rx="175" ry="18" fill="#12304A" opacity="0.08"/>
+  <!-- 3-unit ceramic dental bridge & crown restoration -->
+  <!-- Left abutment tooth -->
+  <path d="M188 158C188 136 206 124 232 124C258 124 274 136 274 158V224C274 238 264 252 252 266C244 274 238 266 234 250C230 266 220 274 212 266C198 250 188 238 188 224V158Z" fill="#FFFFFF" stroke="#12304A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Center pontic crown -->
+  <path d="M276 144C276 122 296 112 320 112C344 112 364 122 364 144V206C364 218 350 226 320 226C290 226 276 218 276 206V144Z" fill="#FFFFFF" stroke="#159A9A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Right abutment tooth -->
+  <path d="M366 158C366 136 382 124 408 124C434 124 452 136 452 158V224C452 238 442 252 428 266C420 274 410 266 406 250C402 266 396 274 388 266C376 252 366 238 366 224V158Z" fill="#FFFFFF" stroke="#12304A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Connecting bridge highlights -->
+  <path d="M274 166H276M364 166H366" stroke="#159A9A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M294 134C308 126 332 126 346 134" stroke="#159A9A" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <!-- Subtle crown icon above -->
+  <path d="M300 76L308 92H332L340 76L328 84L320 70L312 84L300 76Z" fill="#159A9A"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bg-ex" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E8F6F3"/>
+      <stop offset="100%" stop-color="#D0EDE7"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-ex)"/>
+  <circle cx="320" cy="180" r="122" fill="#FFFFFF" fill-opacity="0.65"/>
+  <!-- Soft gum curve -->
+  <path d="M180 245C225 224 272 224 320 224C368 224 415 224 460 245V286H180V245Z" fill="#E8F6F3" stroke="#159A9A" stroke-width="2.5"/>
+  <!-- Gentle lifted tooth -->
+  <path d="M276 110C260 126 258 154 268 180L284 228C288 240 302 244 310 235C315 229 318 218 320 218C322 218 325 229 330 235C338 244 352 240 356 228L372 180C382 154 380 126 364 110C350 96 336 96 326 102C322 104 318 104 314 102C304 96 290 96 276 110Z" fill="#FFFFFF" stroke="#12304A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Gentle upward motion arrows -->
+  <path d="M320 82V54M320 54L310 64M320 54L330 64" stroke="#159A9A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Care & comfort badge -->
+  <rect x="386" y="102" width="118" height="44" rx="12" fill="#FFFFFF" stroke="#D5E7E4" stroke-width="2"/>
+  <circle cx="408" cy="124" r="10" fill="#E8F6F3"/>
+  <path d="M404 124L407 127L413 121" stroke="#159A9A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="426" y="117" width="60" height="5" rx="2.5" fill="#12304A" opacity="0.75"/>
+  <rect x="426" y="128" width="42" height="4" rx="2" fill="#71808D" opacity="0.5"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bg-w" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E8F6F3"/>
+      <stop offset="100%" stop-color="#CDECE6"/>
+    </radialGradient>
+    <linearGradient id="tooth-w" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F7FBFB"/>
+      <stop offset="100%" stop-color="#E6F2F2"/>
+    </linearGradient>
+    <linearGradient id="beam-w" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#159A9A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#159A9A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-w)"/>
+  <circle cx="320" cy="175" r="130" fill="#FFFFFF" fill-opacity="0.55"/>
+  <path d="M210 60H430L390 215H250L210 60Z" fill="url(#beam-w)"/>
+  <rect x="255" y="42" width="130" height="22" rx="11" fill="#12304A"/>
+  <rect x="275" y="64" width="90" height="8" rx="4" fill="#159A9A"/>
+  <!-- Clean shining tooth -->
+  <path d="M262 118C243 136 240 168 250 198L270 264C275 278 292 284 303 274C310 268 315 256 320 241C325 256 330 268 337 274C348 284 365 278 370 264L390 198C400 168 397 136 378 118C363 104 344 102 330 108C324 111 316 111 310 108C296 102 277 104 262 118Z" fill="url(#tooth-w)" stroke="#12304A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M276 146C273 160 274 176 280 190" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M294 172C306 184 334 184 346 172" stroke="#159A9A" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Sparkles -->
+  <path d="M412 108L417 123L432 128L417 133L412 148L407 133L392 128L407 123L412 108Z" fill="#159A9A"/>
+  <path d="M226 144L230 154L240 158L230 162L226 172L222 162L212 158L222 154L226 144Z" fill="#159A9A" opacity="0.85"/>
+  <circle cx="434" cy="182" r="5" fill="#12304A" opacity="0.2"/>
+  <circle cx="204" cy="212" r="6" fill="#159A9A" opacity="0.25"/>
+  <!-- Shade guide dots -->
+  <rect x="242" y="302" width="156" height="24" rx="12" fill="#FFFFFF" stroke="#D5E7E4" stroke-width="1.5"/>
+  <circle cx="268" cy="314" r="6" fill="#E8ECEC"/>
+  <circle cx="294" cy="314" r="6" fill="#F1F5F4"/>
+  <circle cx="320" cy="314" r="6" fill="#F7FAF9"/>
+  <circle cx="346" cy="314" r="6" fill="#FFFFFF" stroke="#159A9A" stroke-width="2"/>
+  <circle cx="372" cy="314" r="6" fill="#159A9A"/>
+</svg>
